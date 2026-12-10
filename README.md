@@ -26,4 +26,4 @@ and jam on hardware synths.
 - [**quasar-lv2**](https://github.com/kassoulet/quasar-lv2): bitcrusher/distortion LV2 plugin
 - Live techno jams on [YouTube](https://www.youtube.com/@kassoulet)
 
-🌐 [kassoulet.free.fr](http://kassoulet.free.fr) · 💼 [LinkedIn](https://www.linkedin.com/in/kassoulet/)
+🌐 [kassoulet.github.io](https://kassoulet.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/kassoulet/)
